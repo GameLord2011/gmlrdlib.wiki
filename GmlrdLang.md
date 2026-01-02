@@ -1,0 +1,3 @@
+# GmlrdLang, an alternative language system for Minecraft
+
+This is a translation system made to combat [MC-265322](https://bugs.mojang.com/browse/MC/issues/MC-265322), a client exploit that allows servers to see what mods you have. There are some... more elegant ways to do this (see [net.wurstclient.WurstTranslator](https://github.com/Wurst-Imperium/Wurst7/blob/master/src/main/java/net/wurstclient/WurstTranslator.java)), but I wanted to make my own for multi-mod use with some fancier things, such as fallbacks, dynamic keys, and some other fancy things. (Open an error if you see something that's missing.)
