@@ -1,0 +1,1 @@
+Hello, and welcome to the GameLordLib wiki. This is a **client** library that provides utilities for Minecraft Mods built off of fabric.
